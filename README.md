@@ -1,5 +1,7 @@
 # Ezkielyna Agent
 
+[![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
+
 An open-source AI coding agent for the terminal and the desktop, preconfigured for the
 [Ezkielyna AI API gateway](https://api.ezkielyna.store). It is a fork of [OpenCode](https://github.com/anomalyco/opencode)
 v1.19.3 (MIT) with privacy-first defaults, an Indonesian + English interface and a few agent features of its own.
